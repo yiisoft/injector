@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  rector:
+  rector-cs:
     permissions:
       contents: write  # Required to commit formatting fixes back to the PR
     uses: yiisoft/actions/.github/workflows/rector-cs.yml@master
